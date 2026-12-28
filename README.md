@@ -20,6 +20,6 @@ A website about my Education, skills, and work experience
 -   Double-click index.html to view the website in you broswer 
 
 ## Project Link
-[Single-page CV project ](https://roadmap.sh/packs/html/single-page-cv)
+[Single-page CV project ](https://github.com/KiRa-ui-lang/Single-page-cv)
 
-[project page](https://github.com/KiRa-ui-lang/Single-page-cv)
+[Project URL](https://roadmap.sh/projects/single-page-cv)
