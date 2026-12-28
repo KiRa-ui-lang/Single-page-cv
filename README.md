@@ -22,3 +22,4 @@ A website about my Education, skills, and work experience
 ## Project Link
 
 [Single-page CV project ](https://roadmap.sh/packs/html/single-page-cv)
+[project page](https://github.com/KiRa-ui-lang/Single-page-cv)
